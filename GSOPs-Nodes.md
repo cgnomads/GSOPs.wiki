@@ -28,3 +28,9 @@ The following utilities are available to assist in the meshing process:
 * `gaussian_splats_prepare_for_vdb`: Perform common filtering and smoothing operations on splats to assist in the meshing process.
 * `gaussian_splats_vdb_slice`: Extract geometry from a cross-section of a VDB (e.g., to fill holes with `splats_from_polygons`).
 * `vdb_from_gaussian_splats`: Create a VDB from Gaussian Splats (i.e., to generate a coarse mesh).
+
+## Toys
+GSOPs 2.5 also introduced new "toys" for your convenience. **These toys are undocumented and experimental!** However, [example scenes](https://github.com/david-rhodes/GSOPs/tree/develop/hip) are available for your reference.
+* `gaussian_splats_advect`: Advect Gaussian splats using a velocity field.
+* `gaussian_splats_font`: Create text from Gaussian splats.
+* `gaussian_splats_jellify`: Perform softbody (Vellum) simulation on Gaussian splats using a coarse mesh.
