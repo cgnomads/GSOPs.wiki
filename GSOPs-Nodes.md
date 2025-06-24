@@ -18,6 +18,9 @@ For more information regarding any of the following nodes, please reference the 
 * `gaussian_splats_transform`: Translate, rotate, and scale splats. _Added support for splat scaling and SH rotation via detail or point trasnsformations._
 * `gaussian_splats_visualize_boxes`: Visualize Gaussian splats as opaque primitives (box and ellipsoid).
 
+## Early Access Nodes
+For even more features, check out our [Early Access](https://github.com/cgnomads/GSOPs/wiki/Early-Access-Content) features.
+
 ## Coarse Meshing
 GSOPs 2.5 introduced dependency-free coarse meshing for 3D Gaussian Splatting. Coarse meshes are an effective "sparse node graph" for splat editing operations.
 
