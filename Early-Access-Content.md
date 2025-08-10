@@ -1,4 +1,9 @@
 ## Early Access Features 
+### Coming Soon
+* `gaussian_splats_enhance`: Enhance Gaussian splats with feature attributes, improved normals, and ambient occlusion.
+* `gaussian_splats_sharpen`: Sharpen Gaussian splat scenes (including any attribute).
+
+### July 3, 2025
 * `gaussian_splats_mirror`: Mirror Gaussian splats while preserving view-dependent effects (spherical harmonics).
 * `gaussian_splats_import` LOP: Imports Gaussian splat primitives into a Solaris stage and applies a shader for ray-tracing.
 
