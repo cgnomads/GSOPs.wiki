@@ -1,7 +1,7 @@
 ## Early Access Features 
 ### Coming Soon
 * `gaussian_splats_histogram`: Plot and edit splats in histogram space based on any floating point attribute (great for targeted adjustments and cleanup).
-* Custom file importer: In addition to `ply`, import `.gsplat` and `.spz` file formats.
+* **Custom file importer:** In addition to `ply`, import `.gsplat` and `.spz` file formats.
 * **Configurable viewport renderer**: Unlock "**live compositing**", "**depth**" and "**worldPos**" render modes.
 
 
