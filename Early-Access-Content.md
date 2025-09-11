@@ -1,9 +1,9 @@
 ## Early Access Features 
-### Coming VERY Soon
-* `gaussian_splats_histogram`: Plot and edit splats in histogram space based on any floating point attribute (great for targeted adjustments and cleanup).
+
+### September 10, 2025
 * **Custom file importer:** In addition to `ply`, import `.gsplat` and `.spz` file formats.
 * **Configurable viewport renderer**: Unlock "**live compositing**", "**depth**" and "**worldPos**" render modes.
-
+* `gaussian_splats_histogram`: Plot and edit splats in histogram space based on any floating point attribute (great for targeted adjustments and cleanup).
 
 ### August 10, 2025
 * `gaussian_splats_enhance`: Enhance Gaussian splats with feature attributes, improved normals, and ambient occlusion.
@@ -14,5 +14,7 @@
 * `gaussian_splats_import` LOP: Imports Gaussian splat primitives into a Solaris stage and applies a shader for ray-tracing.
 
 Gain access to new features and content by subscribing on [Buy Me a Coffee](https://buymeacoffee.com/gsopsproject). 
+
+Please note: internet connection is required to authenticate Early Access content for every Houdini launch. If you require offline usage, please contact us regarding a [Studio License](https://www.cgnomads.com/licensing).
 
 _This wiki will be updated regularly._
