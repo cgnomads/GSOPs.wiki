@@ -6,7 +6,7 @@
 * `gaussian_splats_histogram`: Plot and edit splats in histogram space based on any floating point attribute (great for targeted adjustments and cleanup).
 
 ### August 10, 2025
-* `gaussian_splats_enhance`: Enhance Gaussian splats with feature attributes, improved normals, and ambient occlusion.
+* `gaussian_splats_enhance`: Enhance Gaussian splats with feature attributes, improved normals, ambient occlusion and roughness approximations.
 * `gaussian_splats_sharpen`: Sharpen Gaussian splat scenes (including any attribute).
 
 ### July 3, 2025
