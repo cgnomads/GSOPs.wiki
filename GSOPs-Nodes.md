@@ -3,6 +3,8 @@ For more information regarding any of the following nodes, please reference the 
 
 * `gaussian_splats_align_by_points`: Align a Gaussian splat model to the world origin. _Now supports SH rotation._
 * `gaussian_splats_attribute_adjust`: Quickly modify and preview Gaussian splat attributes, including spherical harmonics.
+* `gaussian_splats_bake`: Bake Gaussian splats to points, mesh, and density volumes. Great for voxelizing splats, converting to coloured meshes, and simulating volumes.
+* `gaussian_splats_convert`: Convert between GSOPs and Houdini's native splat conventions (attributes).
 * `gaussian_splats_crop`: Crop or group a splat model.
 * `gaussian_splats_dbscan`: Density-based spatial clustering useful for removing noise and outliers.
 * `gaussian_splats_deform`: Deform splat models using polygonal geometry (e.g., using meshes created with GSOPs Coarse Meshing Utilities). _Now supports per-point scale and SH rotation._
@@ -13,6 +15,7 @@ For more information regarding any of the following nodes, please reference the 
 * `gaussian_splats_hald_clut`: Apply color adjustment to splats based on [Hald Color Look-Up Tables](https://www.quelsolaar.com/technology/clut.html).
 * `gaussian_splats_import`: Load a trained Gaussian splat model, converting all relevant data to native Houdini point attributes. _Updated to support SH refactor and downstream edits._
 * `gaussian_splats_import_cameras`: Import a cameras.json file generated as a result of training Gaussian splat models (via Inria's implementation).
+- `gaussian_splats_reduce`: Developed by [Bailey Tsang](https://www.linkedin.com/in/baileytsang/) and [Eyeline](https://eyelinestudios.com/), this [NanoGS](https://saliteta.github.io/NanoGS/)-inspired tool intelligently decimates Gaussian splat models. 
 * `gaussian_splats_relight_ibl`: Relight Gaussian splat models using image-based lighting techniques.
 * `gaussian_splats_source`: Convert point geometry (as defined by `gaussian_splats_import`) into "Gaussian Splat" primitives, enabling their rendering in the viewport. _This is a wrapper around the old `GSplat Source`._
 * `gaussian_splats_transform`: Translate, rotate, and scale splats. _Added support for splat scaling and SH rotation via detail or point trasnsformations._
