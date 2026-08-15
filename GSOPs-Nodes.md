@@ -13,10 +13,13 @@ For more information regarding any of the following nodes, please reference the 
 * `gaussian_splats_from_polygons`: Create Gaussian splats (without training) from surfaces or volumes for splat infill and other creative effects.
 * `gaussian_splats_generate_training_data`: Generate synthetic data suitable for training clean Gaussian splat models. _Now supports rendering with Karma and other 3rd party renderers._ 
 * `gaussian_splats_hald_clut`: Apply color adjustment to splats based on [Hald Color Look-Up Tables](https://www.quelsolaar.com/technology/clut.html).
+* `gaussian_splats_histogram`: Plot and edit splats in histogram space based on any floating point attribute (great for targeted adjustments and cleanup).
 * `gaussian_splats_import`: Load a trained Gaussian splat model, converting all relevant data to native Houdini point attributes. _Updated to support SH refactor and downstream edits._
 * `gaussian_splats_import_cameras`: Import a cameras.json file generated as a result of training Gaussian splat models (via Inria's implementation).
-- `gaussian_splats_reduce`: Developed by [Bailey Tsang](https://www.linkedin.com/in/baileytsang/) and [Eyeline](https://eyelinestudios.com/), this [NanoGS](https://saliteta.github.io/NanoGS/)-inspired tool intelligently decimates Gaussian splat models. 
+* `gaussian_splats_mirror`: Mirror Gaussian splats while preserving view-dependent effects (spherical harmonics).
+* `gaussian_splats_reduce`: Developed by [Bailey Tsang](https://www.linkedin.com/in/baileytsang/) and [Eyeline](https://eyelinestudios.com/), this [NanoGS](https://saliteta.github.io/NanoGS/)-inspired tool intelligently decimates Gaussian splat models. 
 * `gaussian_splats_relight_ibl`: Relight Gaussian splat models using image-based lighting techniques.
+* `gaussian_splats_sharpen`: Sharpen Gaussian splat scenes (including any attribute).
 * `gaussian_splats_source`: Convert point geometry (as defined by `gaussian_splats_import`) into "Gaussian Splat" primitives, enabling their rendering in the viewport. _This is a wrapper around the old `GSplat Source`._
 * `gaussian_splats_transform`: Translate, rotate, and scale splats. _Added support for splat scaling and SH rotation via detail or point trasnsformations._
 * `gaussian_splats_visualize_boxes`: Visualize Gaussian splats as opaque primitives (box and ellipsoid).
